@@ -664,6 +664,22 @@
   "transparente": false,
   "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JbACdMoLT9A5HHArsJdQuBegA/PafLjEL7xDVHXfV2h1VN1pPXuylp6BBicF0j6lz0goYrclPAduqicopg2YhuLXozZK/TGZo1rSxXitLsKp9zoBOnYMPh6VuxbSyfrr1GVW/yNn3HsXIS4OF0qAfI8CGYY/SGSJqdzi9wEAAAA=="
  },
+ "livros/sertao-sem-fim/maquinas-de-tristeza.jpg": {
+  "hash": "6bc640809992",
+  "largura": 3508,
+  "altura": 2480,
+  "larguras": [
+   480,
+   720,
+   960,
+   1600,
+   2400
+  ],
+  "qualidade": 90,
+  "cor": "#f8f8f8",
+  "transparente": false,
+  "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYABEAPu1krE6ppaQiKA1RMB2JQAAF2j1/pvR5NzPH/9haAAD+8dtQZJdtjNeCGGNPHLvuLAT09Bby2np5g45enE6hZfKNr5dXXxw9rXReyWDRqq8O+vxrkJW+0m8yytAXAAAA"
+ },
  "livros/sertao-sem-fim/nonada.jpg": {
   "hash": "c5252322e8c7",
   "largura": 2400,
@@ -711,22 +727,6 @@
   "cor": "#f8d8a8",
   "transparente": false,
   "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JbACdMoMYJn/AbGdCfeTCepvaXAD+s7dIPCSEgUTPCPt9VJ+KT1tBO4W6alZ6AUtZvcXVV5vd2QrXK5XMqkrq2+ji4S3+dLTYZQhYO9PwjiTxPCd87mA8/kkquDR5RLIWo1iI94kuFRKjgSfD3ohdgAA="
- },
- "livros/sertao-sem-fim/rio-azul.jpg": {
-  "hash": "6899c88b9a77",
-  "largura": 2409,
-  "altura": 1522,
-  "larguras": [
-   480,
-   720,
-   960,
-   1600,
-   2400
-  ],
-  "qualidade": 90,
-  "cor": "#c8e8e8",
-  "transparente": false,
-  "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBACdASoYAA8APu1iqU2ppaQiMAgBMB2JYgCdMoADTfUiHf0fC813SAD+6wn2D5BZho8ypHhxhgOjdAgWvHzaZt0dFA2qEQqjGhMJY9wZPEBH/8fYo8m+RR5bZ5bbFjT+a8hs8dGeT20G+mlQgVsrv2K2Y7TOo0f/ZNAyt+TX49qJJSmyvWYkQCLWImB5BXN/NEyVJBa0AgQA"
  },
  "livros/sertao-sem-fim/rio.jpg": {
   "hash": "26500b621d20",
